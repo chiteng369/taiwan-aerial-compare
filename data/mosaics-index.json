@@ -1,0 +1,2598 @@
+{
+  "source": "https://gis.sinica.edu.tw/",
+  "fetchedAt": "2026-12-13T09:57:50.852Z",
+  "totalCount": 99,
+  "regionCounts": {
+    "全臺": 2,
+    "臺北市": 27,
+    "基隆市": 1,
+    "桃園市": 12,
+    "新竹": 6,
+    "臺中市": 9,
+    "彰化縣": 2,
+    "嘉義": 1,
+    "臺南市": 16,
+    "高雄市": 10,
+    "屏東縣": 1,
+    "宜蘭縣": 4,
+    "花蓮縣": 4,
+    "澎湖縣": 3,
+    "金門縣": 1
+  },
+  "mosaics": [
+    {
+      "id": "tileserver:Taiwan_Corona_1966",
+      "endpoint": "tileserver",
+      "layerId": "Taiwan_Corona_1966",
+      "region": "全臺",
+      "regionOrder": 0,
+      "title": "1966-Corona衛星影像",
+      "year": "1966",
+      "isAiColor": false,
+      "isWideCoverage": true,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/tileserver/file-exists.php?img=Taiwan_Corona_1966-png-{z}-{x}-{y}",
+      "bbox": [
+        119.25316,
+        23.22554,
+        122.32178,
+        25.47165
+      ],
+      "center": [
+        121.522,
+        25.042
+      ],
+      "defaultZoom": 11.5,
+      "maxzoom": 17,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tileserver:Taiwan_Corona_1969",
+      "endpoint": "tileserver",
+      "layerId": "Taiwan_Corona_1969",
+      "region": "全臺",
+      "regionOrder": 0,
+      "title": "1969-Corona衛星影像",
+      "year": "1969",
+      "isAiColor": false,
+      "isWideCoverage": true,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/tileserver/file-exists.php?img=Taiwan_Corona_1969-png-{z}-{x}-{y}",
+      "bbox": [
+        120.25561,
+        23.5952,
+        122.23724,
+        25.47239
+      ],
+      "center": [
+        121.522,
+        25.042
+      ],
+      "defaultZoom": 12.2,
+      "maxzoom": 17,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_1944",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_1944",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "美軍航照影像(1944)",
+      "year": "1944",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_1944-png-{z}-{x}-{y}",
+      "bbox": [
+        121.43521,
+        24.97559,
+        121.60037,
+        25.10284
+      ],
+      "center": [
+        121.51779,
+        25.03922
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_1944c",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_1944c",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "美軍航照影像(1944)涵蓋圖",
+      "year": "1944",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_1944c-png-{z}-{x}-{y}",
+      "bbox": [
+        121.40685,
+        24.93394,
+        121.64404,
+        25.16829
+      ],
+      "center": [
+        121.52545,
+        25.05112
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:sinica_19450423",
+      "endpoint": "taipei",
+      "layerId": "sinica_19450423",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "中央研究院1945年4月空照",
+      "year": "1945",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=sinica_19450423-png-{z}-{x}-{y}",
+      "bbox": [
+        121.53233,
+        24.97185,
+        121.70316,
+        25.12556
+      ],
+      "center": [
+        121.61775,
+        25.04871
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_19450423",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_19450423",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "南港舊航照圖(1945)",
+      "year": "1945",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_19450423-png-{z}-{x}-{y}",
+      "bbox": [
+        121.59215,
+        25.02817,
+        121.63354,
+        25.07603
+      ],
+      "center": [
+        121.61285,
+        25.0521
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_194503",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_194503",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "美軍航照影像(1945/3/13攝)",
+      "year": "1945",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_194503-png-{z}-{x}-{y}",
+      "bbox": [
+        121.47224,
+        25.01698,
+        121.56961,
+        25.09112
+      ],
+      "center": [
+        121.52093,
+        25.05405
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_194504",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_194504",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "美軍航照影像(1945/4/1攝)",
+      "year": "1945",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_194504-png-{z}-{x}-{y}",
+      "bbox": [
+        121.22293,
+        24.84387,
+        121.74937,
+        25.31447
+      ],
+      "center": [
+        121.48615,
+        25.07917
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_194506",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_194506",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "美軍航照影像(1945/6/17攝)",
+      "year": "1945",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_194506-png-{z}-{x}-{y}",
+      "bbox": [
+        121.47289,
+        24.99036,
+        121.58225,
+        25.08482
+      ],
+      "center": [
+        121.52757,
+        25.03759
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_1947_ac",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_1947_ac",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "美軍航照影像(1947)",
+      "year": "1947",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_1947_ac-png-{z}-{x}-{y}",
+      "bbox": [
+        121.44699,
+        24.97421,
+        121.62715,
+        25.1301
+      ],
+      "center": [
+        121.53707,
+        25.05216
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:TaipeiTamsui_1947",
+      "endpoint": "taipei",
+      "layerId": "TaipeiTamsui_1947",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "臺北和淡水航照影像(1947)",
+      "year": "1947",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=TaipeiTamsui_1947-png-{z}-{x}-{y}",
+      "bbox": [
+        121.44699,
+        24.97421,
+        121.62715,
+        25.1301
+      ],
+      "center": [
+        121.53707,
+        25.05216
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_1948",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_1948",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "美軍航照影像(1948)",
+      "year": "1948",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_1948-png-{z}-{x}-{y}",
+      "bbox": [
+        121.40173,
+        24.96609,
+        121.67197,
+        25.19986
+      ],
+      "center": [
+        121.53685,
+        25.08298
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_1956",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_1956",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "臺北市舊航照影像(1956)",
+      "year": "1956",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_1956-png-{z}-{x}-{y}",
+      "bbox": [
+        121.43894,
+        24.99067,
+        121.6559,
+        25.11601
+      ],
+      "center": [
+        121.54742,
+        25.05334
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_1963",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_1963",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "臺北市舊航照影像(1963)",
+      "year": "1963",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_1963-png-{z}-{x}-{y}",
+      "bbox": [
+        121.46799,
+        24.9579,
+        121.63896,
+        25.11809
+      ],
+      "center": [
+        121.55348,
+        25.038
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_1964",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_1964",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "臺北市舊航照影像(1964)",
+      "year": "1964",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_1964-png-{z}-{x}-{y}",
+      "bbox": [
+        121.49082,
+        24.96373,
+        121.63856,
+        25.05631
+      ],
+      "center": [
+        121.56469,
+        25.01002
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_1965",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_1965",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "臺北市舊航照影像(1965)",
+      "year": "1965",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_1965-png-{z}-{x}-{y}",
+      "bbox": [
+        121.40173,
+        24.96609,
+        121.67197,
+        25.19986
+      ],
+      "center": [
+        121.53685,
+        25.08298
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:sinica_19670629",
+      "endpoint": "taipei",
+      "layerId": "sinica_19670629",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "中央研究院1967年6月空照",
+      "year": "1967",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=sinica_19670629-png-{z}-{x}-{y}",
+      "bbox": [
+        121.53233,
+        24.97185,
+        121.70316,
+        25.12556
+      ],
+      "center": [
+        121.61775,
+        25.04871
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_1967",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_1967",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "臺北市舊航照影像(1967)",
+      "year": "1967",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_1967-png-{z}-{x}-{y}",
+      "bbox": [
+        121.46799,
+        24.9579,
+        121.63896,
+        25.11809
+      ],
+      "center": [
+        121.55348,
+        25.038
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_1968",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_1968",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "臺北市舊航照影像(1968)",
+      "year": "1968",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_1968-png-{z}-{x}-{y}",
+      "bbox": [
+        121.44048,
+        24.95751,
+        121.65967,
+        25.21226
+      ],
+      "center": [
+        121.55008,
+        25.08489
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:sinica_19720118",
+      "endpoint": "taipei",
+      "layerId": "sinica_19720118",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "中央研究院1972年1月空照",
+      "year": "1972",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=sinica_19720118-png-{z}-{x}-{y}",
+      "bbox": [
+        121.53233,
+        24.97185,
+        121.70316,
+        25.12556
+      ],
+      "center": [
+        121.61775,
+        25.04871
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:sinica_19740806",
+      "endpoint": "taipei",
+      "layerId": "sinica_19740806",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "中央研究院1974年8月空照",
+      "year": "1974",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=sinica_19740806-png-{z}-{x}-{y}",
+      "bbox": [
+        121.53233,
+        24.97185,
+        121.70316,
+        25.12556
+      ],
+      "center": [
+        121.61775,
+        25.04871
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_1974",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_1974",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "臺北市舊航照影像(1974)",
+      "year": "1974",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "jpg",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_1974-jpg-{z}-{x}-{y}",
+      "bbox": [
+        121.34166,
+        24.93627,
+        121.7248,
+        25.22989
+      ],
+      "center": [
+        121.53323,
+        25.08308
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:sinica_1979",
+      "endpoint": "taipei",
+      "layerId": "sinica_1979",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "中央研究院1979年8月空照",
+      "year": "1979",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=sinica_1979-png-{z}-{x}-{y}",
+      "bbox": [
+        121.53233,
+        24.97185,
+        121.70316,
+        25.12556
+      ],
+      "center": [
+        121.61775,
+        25.04871
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:sinica_19790801",
+      "endpoint": "taipei",
+      "layerId": "sinica_19790801",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "中央研究院1979年8月像片基本圖",
+      "year": "1979",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "jpg",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=sinica_19790801-jpg-{z}-{x}-{y}",
+      "bbox": [
+        121.53233,
+        24.97185,
+        121.70316,
+        25.12556
+      ],
+      "center": [
+        121.61775,
+        25.04871
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_1980_AI",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_1980_AI",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "臺北市及其周邊正射影像AI彩色化(1980s)",
+      "year": "1980",
+      "isAiColor": true,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_1980_AI-png-{z}-{x}-{y}",
+      "bbox": [
+        121.40561,
+        24.92452,
+        121.68426,
+        25.22522
+      ],
+      "center": [
+        121.54494,
+        25.07487
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_1980",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_1980",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "臺北市舊航照影像(1980)",
+      "year": "1980",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_1980-png-{z}-{x}-{y}",
+      "bbox": [
+        121.40561,
+        24.92452,
+        121.68426,
+        25.22522
+      ],
+      "center": [
+        121.54494,
+        25.07487
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:sinica_1984",
+      "endpoint": "taipei",
+      "layerId": "sinica_1984",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "中央研究院1984年9月空照",
+      "year": "1984",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=sinica_1984-png-{z}-{x}-{y}",
+      "bbox": [
+        121.58736,
+        25.0304,
+        121.64307,
+        25.08008
+      ],
+      "center": [
+        121.61522,
+        25.05524
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:sinica_19940708",
+      "endpoint": "taipei",
+      "layerId": "sinica_19940708",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "中央研究院1994年7月空照",
+      "year": "1994",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "jpg",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=sinica_19940708-jpg-{z}-{x}-{y}",
+      "bbox": [
+        121.53233,
+        24.97185,
+        121.70316,
+        25.12556
+      ],
+      "center": [
+        121.61775,
+        25.04871
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taipei:Taipei_aerialphoto_2003",
+      "endpoint": "taipei",
+      "layerId": "Taipei_aerialphoto_2003",
+      "region": "臺北市",
+      "regionOrder": 1,
+      "title": "臺北市舊航照影像(2003)",
+      "year": "2003",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taipei/file-exists.php?img=Taipei_aerialphoto_2003-png-{z}-{x}-{y}",
+      "bbox": [
+        121.43872,
+        24.89373,
+        121.67993,
+        25.2033
+      ],
+      "center": [
+        121.55933,
+        25.04852
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "keelung:Keelung_aerialphoto_1962",
+      "endpoint": "keelung",
+      "layerId": "Keelung_aerialphoto_1962",
+      "region": "基隆市",
+      "regionOrder": 2,
+      "title": "基隆市區舊航照影像(1962)",
+      "year": "1962",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/keelung/file-exists.php?img=Keelung_aerialphoto_1962-png-{z}-{x}-{y}",
+      "bbox": [
+        121.72564,
+        25.11233,
+        121.78204,
+        25.1617
+      ],
+      "center": [
+        121.75384,
+        25.13702
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taoyuan:Taoyuan_aerialphoto_1945",
+      "endpoint": "taoyuan",
+      "layerId": "Taoyuan_aerialphoto_1945",
+      "region": "桃園市",
+      "regionOrder": 3,
+      "title": "桃園市桃園區(原桃園市)舊航照(1945)",
+      "year": "1945",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taoyuan/file-exists.php?img=Taoyuan_aerialphoto_1945-png-{z}-{x}-{y}",
+      "bbox": [
+        121.26989,
+        24.95461,
+        121.33331,
+        25.01609
+      ],
+      "center": [
+        121.3016,
+        24.98535
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taoyuan:Taoyuan_aerialphoto_1948",
+      "endpoint": "taoyuan",
+      "layerId": "Taoyuan_aerialphoto_1948",
+      "region": "桃園市",
+      "regionOrder": 3,
+      "title": "桃園海岸舊航照(1948)",
+      "year": "1948",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taoyuan/file-exists.php?img=Taoyuan_aerialphoto_1948-png-{z}-{x}-{y}",
+      "bbox": [
+        120.90519,
+        24.84041,
+        121.24479,
+        25.15271
+      ],
+      "center": [
+        121.07499,
+        24.99656
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taoyuan:Taoyuan_aerialphoto_1956C",
+      "endpoint": "taoyuan",
+      "layerId": "Taoyuan_aerialphoto_1956C",
+      "region": "桃園市",
+      "regionOrder": 3,
+      "title": "桃園市桃園區(原桃園市)舊航照(1956)",
+      "year": "1956",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taoyuan/file-exists.php?img=Taoyuan_aerialphoto_1956C-png-{z}-{x}-{y}",
+      "bbox": [
+        121.29413,
+        24.97375,
+        121.34054,
+        25.01634
+      ],
+      "center": [
+        121.31734,
+        24.99504
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taoyuan:Taoyuan_aerialphoto_1956B",
+      "endpoint": "taoyuan",
+      "layerId": "Taoyuan_aerialphoto_1956B",
+      "region": "桃園市",
+      "regionOrder": 3,
+      "title": "桃園海岸舊航照(1956)",
+      "year": "1956",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taoyuan/file-exists.php?img=Taoyuan_aerialphoto_1956B-png-{z}-{x}-{y}",
+      "bbox": [
+        120.93573,
+        24.86577,
+        121.17467,
+        25.0867
+      ],
+      "center": [
+        121.0552,
+        24.97624
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taoyuan:Taoyuan_aerialphoto_1956",
+      "endpoint": "taoyuan",
+      "layerId": "Taoyuan_aerialphoto_1956",
+      "region": "桃園市",
+      "regionOrder": 3,
+      "title": "桃園國際機場舊航照(1956)",
+      "year": "1956",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taoyuan/file-exists.php?img=Taoyuan_aerialphoto_1956-png-{z}-{x}-{y}",
+      "bbox": [
+        121.2195,
+        25.0374,
+        121.26862,
+        25.08268
+      ],
+      "center": [
+        121.24406,
+        25.06004
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taoyuan:Taoyuan_aerialphoto_1965B",
+      "endpoint": "taoyuan",
+      "layerId": "Taoyuan_aerialphoto_1965B",
+      "region": "桃園市",
+      "regionOrder": 3,
+      "title": "桃園海岸舊航照(1965)",
+      "year": "1965",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taoyuan/file-exists.php?img=Taoyuan_aerialphoto_1965B-png-{z}-{x}-{y}",
+      "bbox": [
+        120.99952,
+        24.97186,
+        121.18362,
+        25.12068
+      ],
+      "center": [
+        121.09157,
+        25.04627
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taoyuan:Taoyuan_aerialphoto_1965",
+      "endpoint": "taoyuan",
+      "layerId": "Taoyuan_aerialphoto_1965",
+      "region": "桃園市",
+      "regionOrder": 3,
+      "title": "桃園國際機場舊航照(1965)",
+      "year": "1965",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taoyuan/file-exists.php?img=Taoyuan_aerialphoto_1965-png-{z}-{x}-{y}",
+      "bbox": [
+        121.19128,
+        25.02496,
+        121.27599,
+        25.10215
+      ],
+      "center": [
+        121.23364,
+        25.06356
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taoyuan:Taoyuan_aerialphoto_1970",
+      "endpoint": "taoyuan",
+      "layerId": "Taoyuan_aerialphoto_1970",
+      "region": "桃園市",
+      "regionOrder": 3,
+      "title": "桃園國際機場舊航照",
+      "year": "1970",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taoyuan/file-exists.php?img=Taoyuan_aerialphoto_1970-png-{z}-{x}-{y}",
+      "bbox": [
+        121.16206,
+        24.99656,
+        121.27075,
+        25.10525
+      ],
+      "center": [
+        121.21641,
+        25.05091
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taoyuan:Taoyuan_aerialphoto_1972",
+      "endpoint": "taoyuan",
+      "layerId": "Taoyuan_aerialphoto_1972",
+      "region": "桃園市",
+      "regionOrder": 3,
+      "title": "桃園國際機場舊航照(1972)",
+      "year": "1972",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taoyuan/file-exists.php?img=Taoyuan_aerialphoto_1972-png-{z}-{x}-{y}",
+      "bbox": [
+        121.1897,
+        25.03097,
+        121.31045,
+        25.12808
+      ],
+      "center": [
+        121.25008,
+        25.07953
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taoyuan:Taoyuan_aerialphoto_1974",
+      "endpoint": "taoyuan",
+      "layerId": "Taoyuan_aerialphoto_1974",
+      "region": "桃園市",
+      "regionOrder": 3,
+      "title": "桃園海岸舊航照(1974)",
+      "year": "1974",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taoyuan/file-exists.php?img=Taoyuan_aerialphoto_1974-png-{z}-{x}-{y}",
+      "bbox": [
+        120.92285,
+        24.82937,
+        121.23047,
+        25.11174
+      ],
+      "center": [
+        121.07666,
+        24.97056
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taoyuan:Taoyuan_aerialphoto_1978",
+      "endpoint": "taoyuan",
+      "layerId": "Taoyuan_aerialphoto_1978",
+      "region": "桃園市",
+      "regionOrder": 3,
+      "title": "桃園國際機場舊航照(1978)",
+      "year": "1978",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taoyuan/file-exists.php?img=Taoyuan_aerialphoto_1978-png-{z}-{x}-{y}",
+      "bbox": [
+        121.17754,
+        25.02188,
+        121.26184,
+        25.1263
+      ],
+      "center": [
+        121.21969,
+        25.07409
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taoyuan:Taoyuan_aerialphoto_2017",
+      "endpoint": "taoyuan",
+      "layerId": "Taoyuan_aerialphoto_2017",
+      "region": "桃園市",
+      "regionOrder": 3,
+      "title": "桃園水利會正射影像",
+      "year": "2017",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taoyuan/file-exists.php?img=Taoyuan_aerialphoto_2017-png-{z}-{x}-{y}",
+      "bbox": [
+        120.95878,
+        24.55412,
+        121.63694,
+        25.23228
+      ],
+      "center": [
+        121.29786,
+        24.8932
+      ],
+      "defaultZoom": 12.2,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "hsinchu:Hsinchu_aerialphoto_1945",
+      "endpoint": "hsinchu",
+      "layerId": "Hsinchu_aerialphoto_1945",
+      "region": "新竹",
+      "regionOrder": 4,
+      "title": "新竹市舊航照(1945)",
+      "year": "1945",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/hsinchu/file-exists.php?img=Hsinchu_aerialphoto_1945-png-{z}-{x}-{y}",
+      "bbox": [
+        120.81984,
+        24.6889,
+        121.16703,
+        25.01566
+      ],
+      "center": [
+        120.99344,
+        24.85228
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "hsinchu:Hsinchu_aerialphoto_1947",
+      "endpoint": "hsinchu",
+      "layerId": "Hsinchu_aerialphoto_1947",
+      "region": "新竹",
+      "regionOrder": 4,
+      "title": "新竹市舊航照(1947)",
+      "year": "1947",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/hsinchu/file-exists.php?img=Hsinchu_aerialphoto_1947-png-{z}-{x}-{y}",
+      "bbox": [
+        120.81984,
+        24.6889,
+        121.16703,
+        25.01566
+      ],
+      "center": [
+        120.99344,
+        24.85228
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "hsinchu:Hsinchu_aerialphoto_1959",
+      "endpoint": "hsinchu",
+      "layerId": "Hsinchu_aerialphoto_1959",
+      "region": "新竹",
+      "regionOrder": 4,
+      "title": "新竹科學園區舊航照(1959)",
+      "year": "1959",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/hsinchu/file-exists.php?img=Hsinchu_aerialphoto_1959-png-{z}-{x}-{y}",
+      "bbox": [
+        120.96069,
+        24.71312,
+        121.07576,
+        24.81411
+      ],
+      "center": [
+        121.01823,
+        24.76362
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "hsinchu:Hsinchu_aerialphoto_1972",
+      "endpoint": "hsinchu",
+      "layerId": "Hsinchu_aerialphoto_1972",
+      "region": "新竹",
+      "regionOrder": 4,
+      "title": "新竹市舊航照(1972)",
+      "year": "1972",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/hsinchu/file-exists.php?img=Hsinchu_aerialphoto_1972-png-{z}-{x}-{y}",
+      "bbox": [
+        120.92284,
+        24.74303,
+        121.01923,
+        24.84586
+      ],
+      "center": [
+        120.97104,
+        24.79445
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "hsinchu:Hsinchu_aerialphoto_1973",
+      "endpoint": "hsinchu",
+      "layerId": "Hsinchu_aerialphoto_1973",
+      "region": "新竹",
+      "regionOrder": 4,
+      "title": "新竹科學園區舊航照(1973)",
+      "year": "1973",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/hsinchu/file-exists.php?img=Hsinchu_aerialphoto_1973-png-{z}-{x}-{y}",
+      "bbox": [
+        120.98702,
+        24.75671,
+        121.02607,
+        24.81305
+      ],
+      "center": [
+        121.00655,
+        24.78488
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "hsinchu:Hsinchu_aerialphoto_1976",
+      "endpoint": "hsinchu",
+      "layerId": "Hsinchu_aerialphoto_1976",
+      "region": "新竹",
+      "regionOrder": 4,
+      "title": "新竹市舊航照(1976)",
+      "year": "1976",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/hsinchu/file-exists.php?img=Hsinchu_aerialphoto_1976-png-{z}-{x}-{y}",
+      "bbox": [
+        120.93131,
+        24.77193,
+        121.0099,
+        24.82476
+      ],
+      "center": [
+        120.97061,
+        24.79835
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taichung:Taichung_aerialphoto_1948",
+      "endpoint": "taichung",
+      "layerId": "Taichung_aerialphoto_1948",
+      "region": "臺中市",
+      "regionOrder": 5,
+      "title": "臺中市舊航照影像(1948)",
+      "year": "1948",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taichung/file-exists.php?img=Taichung_aerialphoto_1948-png-{z}-{x}-{y}",
+      "bbox": [
+        120.62,
+        24.095,
+        120.7548,
+        24.1813
+      ],
+      "center": [
+        120.6874,
+        24.13815
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taichung:Gonguan_airport_1956",
+      "endpoint": "taichung",
+      "layerId": "Gonguan_airport_1956",
+      "region": "臺中市",
+      "regionOrder": 5,
+      "title": "臺中公館機場(清泉崗機場)附近地形圖(1956)",
+      "year": "1956",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taichung/file-exists.php?img=Gonguan_airport_1956-png-{z}-{x}-{y}",
+      "bbox": [
+        120.56905,
+        24.20099,
+        120.66444,
+        24.31015
+      ],
+      "center": [
+        120.61675,
+        24.25557
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taichung:Taichung_aerialphoto_1959",
+      "endpoint": "taichung",
+      "layerId": "Taichung_aerialphoto_1959",
+      "region": "臺中市",
+      "regionOrder": 5,
+      "title": "臺中市舊航照影像(1959)",
+      "year": "1959",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taichung/file-exists.php?img=Taichung_aerialphoto_1959-png-{z}-{x}-{y}",
+      "bbox": [
+        120.60987,
+        24.09556,
+        120.72581,
+        24.19455
+      ],
+      "center": [
+        120.66784,
+        24.14506
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taichung:Taichung_aerialphoto_1973",
+      "endpoint": "taichung",
+      "layerId": "Taichung_aerialphoto_1973",
+      "region": "臺中市",
+      "regionOrder": 5,
+      "title": "臺中市舊航照影像(1973)",
+      "year": "1973",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taichung/file-exists.php?img=Taichung_aerialphoto_1973-png-{z}-{x}-{y}",
+      "bbox": [
+        120.52907,
+        24.0882,
+        120.70227,
+        24.23605
+      ],
+      "center": [
+        120.61567,
+        24.16213
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taichung:Taichung_aerialphoto_1976",
+      "endpoint": "taichung",
+      "layerId": "Taichung_aerialphoto_1976",
+      "region": "臺中市",
+      "regionOrder": 5,
+      "title": "臺中市舊航照影像(1976)",
+      "year": "1976",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taichung/file-exists.php?img=Taichung_aerialphoto_1976-png-{z}-{x}-{y}",
+      "bbox": [
+        120.58138,
+        24.09666,
+        120.7348,
+        24.22507
+      ],
+      "center": [
+        120.65809,
+        24.16087
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taichung:Taichung_aerialphoto_1998",
+      "endpoint": "taichung",
+      "layerId": "Taichung_aerialphoto_1998",
+      "region": "臺中市",
+      "regionOrder": 5,
+      "title": "臺中市舊航照影像(1998)【TCUD】",
+      "year": "1998",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taichung/file-exists.php?img=Taichung_aerialphoto_1998-png-{z}-{x}-{y}",
+      "bbox": [
+        120.56326,
+        24.10281,
+        120.79568,
+        24.2217
+      ],
+      "center": [
+        120.67947,
+        24.16226
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taichung:Taichung_aerialphoto_2002",
+      "endpoint": "taichung",
+      "layerId": "Taichung_aerialphoto_2002",
+      "region": "臺中市",
+      "regionOrder": 5,
+      "title": "臺中市舊航照影像(2002)【TCUD】",
+      "year": "2002",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taichung/file-exists.php?img=Taichung_aerialphoto_2002-png-{z}-{x}-{y}",
+      "bbox": [
+        120.56299,
+        24.09983,
+        120.79808,
+        24.22357
+      ],
+      "center": [
+        120.68054,
+        24.1617
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taichung:Taichung_aerialphoto_2005",
+      "endpoint": "taichung",
+      "layerId": "Taichung_aerialphoto_2005",
+      "region": "臺中市",
+      "regionOrder": 5,
+      "title": "臺中市舊航照影像(2005)【TCUD】",
+      "year": "2005",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taichung/file-exists.php?img=Taichung_aerialphoto_2005-png-{z}-{x}-{y}",
+      "bbox": [
+        120.57142,
+        24.10039,
+        120.80732,
+        24.21994
+      ],
+      "center": [
+        120.68937,
+        24.16017
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "taichung:Taichung_aerialphoto_2008",
+      "endpoint": "taichung",
+      "layerId": "Taichung_aerialphoto_2008",
+      "region": "臺中市",
+      "regionOrder": 5,
+      "title": "臺中市舊航照影像(2008)【TCUD】",
+      "year": "2008",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/taichung/file-exists.php?img=Taichung_aerialphoto_2008-png-{z}-{x}-{y}",
+      "bbox": [
+        120.57314,
+        24.10089,
+        120.80709,
+        24.22164
+      ],
+      "center": [
+        120.69012,
+        24.16127
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "changhua:changhua_aerialphoto_1947",
+      "endpoint": "changhua",
+      "layerId": "changhua_aerialphoto_1947",
+      "region": "彰化縣",
+      "regionOrder": 6,
+      "title": "彰化航照影像",
+      "year": "1947",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/changhua/file-exists.php?img=changhua_aerialphoto_1947-png-{z}-{x}-{y}",
+      "bbox": [
+        120.17285,
+        23.70269,
+        120.76175,
+        24.25665
+      ],
+      "center": [
+        120.4673,
+        23.97967
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "changhua:airphoto_zhuoshuei_river",
+      "endpoint": "changhua",
+      "layerId": "airphoto_zhuoshuei_river",
+      "region": "彰化縣",
+      "regionOrder": 6,
+      "title": "濁水溪下游航照影像(2003)",
+      "year": "2003",
+      "isAiColor": false,
+      "isWideCoverage": true,
+      "format": "jpg",
+      "tileUrl": "https://gis.sinica.edu.tw/changhua/file-exists.php?img=airphoto_zhuoshuei_river-jpg-{z}-{x}-{y}",
+      "bbox": [
+        117.84953,
+        21.65607,
+        123.85924,
+        25.64234
+      ],
+      "center": [
+        120.43,
+        23.85
+      ],
+      "defaultZoom": 11.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "chiayi:Chiayi_aerialphoto_1945",
+      "endpoint": "chiayi",
+      "layerId": "Chiayi_aerialphoto_1945",
+      "region": "嘉義",
+      "regionOrder": 7,
+      "title": "嘉義市舊航照影像(1945)",
+      "year": "1945",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/chiayi/file-exists.php?img=Chiayi_aerialphoto_1945-png-{z}-{x}-{y}",
+      "bbox": [
+        120.43078,
+        23.45835,
+        120.48278,
+        23.51023
+      ],
+      "center": [
+        120.45678,
+        23.48429
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tainan:Tainan_aerialphoto_1945",
+      "endpoint": "tainan",
+      "layerId": "Tainan_aerialphoto_1945",
+      "region": "臺南市",
+      "regionOrder": 8,
+      "title": "臺南市舊航照影像(1945)",
+      "year": "1945",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/tainan/file-exists.php?img=Tainan_aerialphoto_1945-png-{z}-{x}-{y}",
+      "bbox": [
+        120.18378,
+        22.97093,
+        120.22772,
+        23.01529
+      ],
+      "center": [
+        120.20575,
+        22.99311
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tainan:aerialimages_1947",
+      "endpoint": "tainan",
+      "layerId": "aerialimages_1947",
+      "region": "臺南市",
+      "regionOrder": 8,
+      "title": "臺南市舊航照影像(1947,高精度)",
+      "year": "1947",
+      "isAiColor": false,
+      "isWideCoverage": true,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/tainan/file-exists.php?img=aerialimages_1947-png-{z}-{x}-{y}",
+      "bbox": [
+        117.84953,
+        21.65607,
+        123.85924,
+        25.64234
+      ],
+      "center": [
+        120.205,
+        22.995
+      ],
+      "defaultZoom": 11.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tainan:Tainan_aerialphoto_1947",
+      "endpoint": "tainan",
+      "layerId": "Tainan_aerialphoto_1947",
+      "region": "臺南市",
+      "regionOrder": 8,
+      "title": "臺南市舊航照影像(1947)A",
+      "year": "1947",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/tainan/file-exists.php?img=Tainan_aerialphoto_1947-png-{z}-{x}-{y}",
+      "bbox": [
+        119.77226,
+        22.75676,
+        120.41243,
+        23.21464
+      ],
+      "center": [
+        120.09235,
+        22.9857
+      ],
+      "defaultZoom": 12.2,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tainan:Zuojhen_aerialphoto_1947",
+      "endpoint": "tainan",
+      "layerId": "Zuojhen_aerialphoto_1947",
+      "region": "臺南市",
+      "regionOrder": 8,
+      "title": "臺南高雄惡地地區舊航照影像(1947~1971)",
+      "year": "1947",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/tainan/file-exists.php?img=Zuojhen_aerialphoto_1947-png-{z}-{x}-{y}",
+      "bbox": [
+        120.33148,
+        22.78271,
+        120.56073,
+        23.10773
+      ],
+      "center": [
+        120.44611,
+        22.94522
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tainan:Tainan_aerialphoto_1948",
+      "endpoint": "tainan",
+      "layerId": "Tainan_aerialphoto_1948",
+      "region": "臺南市",
+      "regionOrder": 8,
+      "title": "臺南市舊航照影像(1948)",
+      "year": "1948",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/tainan/file-exists.php?img=Tainan_aerialphoto_1948-png-{z}-{x}-{y}",
+      "bbox": [
+        119.77226,
+        22.75676,
+        120.41243,
+        23.21464
+      ],
+      "center": [
+        120.09235,
+        22.9857
+      ],
+      "defaultZoom": 12.2,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tainan:Tainan_aerialphoto_1951",
+      "endpoint": "tainan",
+      "layerId": "Tainan_aerialphoto_1951",
+      "region": "臺南市",
+      "regionOrder": 8,
+      "title": "臺南市舊航照影像(1951)",
+      "year": "1951",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/tainan/file-exists.php?img=Tainan_aerialphoto_1951-png-{z}-{x}-{y}",
+      "bbox": [
+        119.77226,
+        22.75676,
+        120.41243,
+        23.21464
+      ],
+      "center": [
+        120.09235,
+        22.9857
+      ],
+      "defaultZoom": 12.2,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tainan:Zuojhen_aerialphoto_1967",
+      "endpoint": "tainan",
+      "layerId": "Zuojhen_aerialphoto_1967",
+      "region": "臺南市",
+      "regionOrder": 8,
+      "title": "臺南左鎮舊航照影像(1967)",
+      "year": "1967",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/tainan/file-exists.php?img=Zuojhen_aerialphoto_1967-png-{z}-{x}-{y}",
+      "bbox": [
+        120.37545,
+        23.02604,
+        120.45533,
+        23.10196
+      ],
+      "center": [
+        120.41539,
+        23.064
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tainan:Zuojhen_aerialphoto_1973",
+      "endpoint": "tainan",
+      "layerId": "Zuojhen_aerialphoto_1973",
+      "region": "臺南市",
+      "regionOrder": 8,
+      "title": "臺南高雄惡地地區舊航照影像(1973~1976)",
+      "year": "1973",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/tainan/file-exists.php?img=Zuojhen_aerialphoto_1973-png-{z}-{x}-{y}",
+      "bbox": [
+        120.32867,
+        22.78931,
+        120.54053,
+        23.09692
+      ],
+      "center": [
+        120.4346,
+        22.94312
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tainan:Tainan_aerialphoto_1974",
+      "endpoint": "tainan",
+      "layerId": "Tainan_aerialphoto_1974",
+      "region": "臺南市",
+      "regionOrder": 8,
+      "title": "臺南市舊航照影像(1974)",
+      "year": "1974",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/tainan/file-exists.php?img=Tainan_aerialphoto_1974-png-{z}-{x}-{y}",
+      "bbox": [
+        119.77226,
+        22.75676,
+        120.41243,
+        23.21464
+      ],
+      "center": [
+        120.09235,
+        22.9857
+      ],
+      "defaultZoom": 12.2,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tainan:aerialimages_1970",
+      "endpoint": "tainan",
+      "layerId": "aerialimages_1970",
+      "region": "臺南市",
+      "regionOrder": 8,
+      "title": "臺南市舊航照影像(1975,高精度)",
+      "year": "1975",
+      "isAiColor": false,
+      "isWideCoverage": true,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/tainan/file-exists.php?img=aerialimages_1970-png-{z}-{x}-{y}",
+      "bbox": [
+        117.84953,
+        21.65607,
+        123.85924,
+        25.64234
+      ],
+      "center": [
+        120.205,
+        22.995
+      ],
+      "defaultZoom": 11.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tainan:Tainan_aerialphoto_1975",
+      "endpoint": "tainan",
+      "layerId": "Tainan_aerialphoto_1975",
+      "region": "臺南市",
+      "regionOrder": 8,
+      "title": "臺南市舊航照影像(1975)",
+      "year": "1975",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "jpg",
+      "tileUrl": "https://gis.sinica.edu.tw/tainan/file-exists.php?img=Tainan_aerialphoto_1975-jpg-{z}-{x}-{y}",
+      "bbox": [
+        119.77226,
+        22.75676,
+        120.41243,
+        23.21464
+      ],
+      "center": [
+        120.09235,
+        22.9857
+      ],
+      "defaultZoom": 12.2,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tainan:Tainan_aerialphoto_2000",
+      "endpoint": "tainan",
+      "layerId": "Tainan_aerialphoto_2000",
+      "region": "臺南市",
+      "regionOrder": 8,
+      "title": "臺南市航照影像(2000)",
+      "year": "2000",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "jpg",
+      "tileUrl": "https://gis.sinica.edu.tw/tainan/file-exists.php?img=Tainan_aerialphoto_2000-jpg-{z}-{x}-{y}",
+      "bbox": [
+        119.77226,
+        22.75676,
+        120.41243,
+        23.21464
+      ],
+      "center": [
+        120.09235,
+        22.9857
+      ],
+      "defaultZoom": 12.2,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tainan:airphoto_bajhang_river",
+      "endpoint": "tainan",
+      "layerId": "airphoto_bajhang_river",
+      "region": "臺南市",
+      "regionOrder": 8,
+      "title": "八掌溪航照影像(2003)",
+      "year": "2003",
+      "isAiColor": false,
+      "isWideCoverage": true,
+      "format": "jpg",
+      "tileUrl": "https://gis.sinica.edu.tw/tainan/file-exists.php?img=airphoto_bajhang_river-jpg-{z}-{x}-{y}",
+      "bbox": [
+        117.84953,
+        21.65607,
+        123.85924,
+        25.64234
+      ],
+      "center": [
+        120.205,
+        22.995
+      ],
+      "defaultZoom": 11.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tainan:airphoto_zengwun_river",
+      "endpoint": "tainan",
+      "layerId": "airphoto_zengwun_river",
+      "region": "臺南市",
+      "regionOrder": 8,
+      "title": "曾文溪航照影像(2003)",
+      "year": "2003",
+      "isAiColor": false,
+      "isWideCoverage": true,
+      "format": "jpg",
+      "tileUrl": "https://gis.sinica.edu.tw/tainan/file-exists.php?img=airphoto_zengwun_river-jpg-{z}-{x}-{y}",
+      "bbox": [
+        117.84953,
+        21.65607,
+        123.85924,
+        25.64234
+      ],
+      "center": [
+        120.205,
+        22.995
+      ],
+      "defaultZoom": 11.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tainan:airphoto_yanshuei_river",
+      "endpoint": "tainan",
+      "layerId": "airphoto_yanshuei_river",
+      "region": "臺南市",
+      "regionOrder": 8,
+      "title": "鹽水溪航照影像(2003)",
+      "year": "2003",
+      "isAiColor": false,
+      "isWideCoverage": true,
+      "format": "jpg",
+      "tileUrl": "https://gis.sinica.edu.tw/tainan/file-exists.php?img=airphoto_yanshuei_river-jpg-{z}-{x}-{y}",
+      "bbox": [
+        117.84953,
+        21.65607,
+        123.85924,
+        25.64234
+      ],
+      "center": [
+        120.205,
+        22.995
+      ],
+      "defaultZoom": 11.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "tainan:Tainan_aerialphoto_2011",
+      "endpoint": "tainan",
+      "layerId": "Tainan_aerialphoto_2011",
+      "region": "臺南市",
+      "regionOrder": 8,
+      "title": "臺南市航照影像(2011)",
+      "year": "2011",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "jpg",
+      "tileUrl": "https://gis.sinica.edu.tw/tainan/file-exists.php?img=Tainan_aerialphoto_2011-jpg-{z}-{x}-{y}",
+      "bbox": [
+        119.77226,
+        22.75676,
+        120.41243,
+        23.21464
+      ],
+      "center": [
+        120.09235,
+        22.9857
+      ],
+      "defaultZoom": 12.2,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "kaohsiung:Kaohsiung_aerialphoto_1944",
+      "endpoint": "kaohsiung",
+      "layerId": "Kaohsiung_aerialphoto_1944",
+      "region": "高雄市",
+      "regionOrder": 9,
+      "title": "高雄市舊航照影像(1944)",
+      "year": "1944",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/kaohsiung/file-exists.php?img=Kaohsiung_aerialphoto_1944-png-{z}-{x}-{y}",
+      "bbox": [
+        120.18751,
+        22.49959,
+        120.43959,
+        22.70165
+      ],
+      "center": [
+        120.31355,
+        22.60062
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "kaohsiung:Kaohsiung_aerialphoto_1945",
+      "endpoint": "kaohsiung",
+      "layerId": "Kaohsiung_aerialphoto_1945",
+      "region": "高雄市",
+      "regionOrder": 9,
+      "title": "高雄市舊航照影像(1945)",
+      "year": "1945",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/kaohsiung/file-exists.php?img=Kaohsiung_aerialphoto_1945-png-{z}-{x}-{y}",
+      "bbox": [
+        120.14336,
+        22.5574,
+        120.47412,
+        22.82235
+      ],
+      "center": [
+        120.30874,
+        22.68988
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "kaohsiung:Kaohsiung_aerialphoto_1947",
+      "endpoint": "kaohsiung",
+      "layerId": "Kaohsiung_aerialphoto_1947",
+      "region": "高雄市",
+      "regionOrder": 9,
+      "title": "高雄市舊航照影像(1947)",
+      "year": "1947",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/kaohsiung/file-exists.php?img=Kaohsiung_aerialphoto_1947-png-{z}-{x}-{y}",
+      "bbox": [
+        120.12486,
+        22.52392,
+        120.49505,
+        22.8205
+      ],
+      "center": [
+        120.30996,
+        22.67221
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "kaohsiung:Kaohsiung_aerialphoto_1956",
+      "endpoint": "kaohsiung",
+      "layerId": "Kaohsiung_aerialphoto_1956",
+      "region": "高雄市",
+      "regionOrder": 9,
+      "title": "高雄市舊航照影像(1956)",
+      "year": "1956",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/kaohsiung/file-exists.php?img=Kaohsiung_aerialphoto_1956-png-{z}-{x}-{y}",
+      "bbox": [
+        120.13541,
+        22.49986,
+        120.4461,
+        22.74885
+      ],
+      "center": [
+        120.29075,
+        22.62436
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "kaohsiung:Kaohsiung_aerialphoto_1959",
+      "endpoint": "kaohsiung",
+      "layerId": "Kaohsiung_aerialphoto_1959",
+      "region": "高雄市",
+      "regionOrder": 9,
+      "title": "高雄市舊航照影像(1959)",
+      "year": "1959",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/kaohsiung/file-exists.php?img=Kaohsiung_aerialphoto_1959-png-{z}-{x}-{y}",
+      "bbox": [
+        120.15086,
+        22.49592,
+        120.4641,
+        22.74696
+      ],
+      "center": [
+        120.30748,
+        22.62144
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "kaohsiung:Kaohsiung_aerialphoto_1960",
+      "endpoint": "kaohsiung",
+      "layerId": "Kaohsiung_aerialphoto_1960",
+      "region": "高雄市",
+      "regionOrder": 9,
+      "title": "高雄市舊航照影像(1960)",
+      "year": "1960",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/kaohsiung/file-exists.php?img=Kaohsiung_aerialphoto_1960-png-{z}-{x}-{y}",
+      "bbox": [
+        120.17499,
+        22.58202,
+        120.445,
+        22.79831
+      ],
+      "center": [
+        120.30999,
+        22.69017
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "kaohsiung:Kaohsiung_aerialphoto_1960b",
+      "endpoint": "kaohsiung",
+      "layerId": "Kaohsiung_aerialphoto_1960b",
+      "region": "高雄市",
+      "regionOrder": 9,
+      "title": "高雄市舊航照影像(1960)B",
+      "year": "1960",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/kaohsiung/file-exists.php?img=Kaohsiung_aerialphoto_1960b-png-{z}-{x}-{y}",
+      "bbox": [
+        120.26706,
+        22.49707,
+        120.383,
+        22.72058
+      ],
+      "center": [
+        120.32503,
+        22.60883
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "kaohsiung:Kaohsiung_aerialphoto_1969",
+      "endpoint": "kaohsiung",
+      "layerId": "Kaohsiung_aerialphoto_1969",
+      "region": "高雄市",
+      "regionOrder": 9,
+      "title": "高雄市舊航照影像(1969)",
+      "year": "1969",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/kaohsiung/file-exists.php?img=Kaohsiung_aerialphoto_1969-png-{z}-{x}-{y}",
+      "bbox": [
+        120.08452,
+        22.45648,
+        120.56574,
+        22.84207
+      ],
+      "center": [
+        120.32513,
+        22.64928
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "kaohsiung:Kaohsiung_aerialphoto_1970s",
+      "endpoint": "kaohsiung",
+      "layerId": "Kaohsiung_aerialphoto_1970s",
+      "region": "高雄市",
+      "regionOrder": 9,
+      "title": "高雄市舊航照影像(1970年代)",
+      "year": "1970",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/kaohsiung/file-exists.php?img=Kaohsiung_aerialphoto_1970s-png-{z}-{x}-{y}",
+      "bbox": [
+        119.90696,
+        22.3891,
+        121.35061,
+        23.54317
+      ],
+      "center": [
+        120.62879,
+        22.96614
+      ],
+      "defaultZoom": 12.2,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "kaohsiung:Kaohsiung_aerialphoto_1984",
+      "endpoint": "kaohsiung",
+      "layerId": "Kaohsiung_aerialphoto_1984",
+      "region": "高雄市",
+      "regionOrder": 9,
+      "title": "高雄市舊航照影像(1984)",
+      "year": "1984",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/kaohsiung/file-exists.php?img=Kaohsiung_aerialphoto_1984-png-{z}-{x}-{y}",
+      "bbox": [
+        120.10958,
+        22.46178,
+        120.53673,
+        22.80409
+      ],
+      "center": [
+        120.32316,
+        22.63294
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "pingtung:Pingtung_aerialphoto_1948",
+      "endpoint": "pingtung",
+      "layerId": "Pingtung_aerialphoto_1948",
+      "region": "屏東縣",
+      "regionOrder": 10,
+      "title": "屏東市區舊航照影像(1948)",
+      "year": "1948",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/pingtung/file-exists.php?img=Pingtung_aerialphoto_1948-png-{z}-{x}-{y}",
+      "bbox": [
+        120.46005,
+        22.64336,
+        120.51253,
+        22.69941
+      ],
+      "center": [
+        120.48629,
+        22.67139
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "yilan:Yilan_aerialphoto_1945",
+      "endpoint": "yilan",
+      "layerId": "Yilan_aerialphoto_1945",
+      "region": "宜蘭縣",
+      "regionOrder": 11,
+      "title": "宜蘭市舊航照影像(1945)",
+      "year": "1945",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/yilan/file-exists.php?img=Yilan_aerialphoto_1945-png-{z}-{x}-{y}",
+      "bbox": [
+        121.71041,
+        24.7179,
+        121.78113,
+        24.78397
+      ],
+      "center": [
+        121.74577,
+        24.75094
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "yilan:Yilan_aerialphoto_1947",
+      "endpoint": "yilan",
+      "layerId": "Yilan_aerialphoto_1947",
+      "region": "宜蘭縣",
+      "regionOrder": 11,
+      "title": "員山鄉舊航照影像(1947)",
+      "year": "1947",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/yilan/file-exists.php?img=Yilan_aerialphoto_1947-png-{z}-{x}-{y}",
+      "bbox": [
+        121.64865,
+        24.688,
+        121.73746,
+        24.76839
+      ],
+      "center": [
+        121.69306,
+        24.7282
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "yilan:Yilan_aerialphoto_1948",
+      "endpoint": "yilan",
+      "layerId": "Yilan_aerialphoto_1948",
+      "region": "宜蘭縣",
+      "regionOrder": 11,
+      "title": "宜蘭市舊航照影像(1948)",
+      "year": "1948",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/yilan/file-exists.php?img=Yilan_aerialphoto_1948-png-{z}-{x}-{y}",
+      "bbox": [
+        121.72979,
+        24.73273,
+        121.77271,
+        24.77194
+      ],
+      "center": [
+        121.75125,
+        24.75234
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "yilan:Yilan_aerialphoto_1978",
+      "endpoint": "yilan",
+      "layerId": "Yilan_aerialphoto_1978",
+      "region": "宜蘭縣",
+      "regionOrder": 11,
+      "title": "宜蘭市舊航照影像(1978)",
+      "year": "1978",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/yilan/file-exists.php?img=Yilan_aerialphoto_1978-png-{z}-{x}-{y}",
+      "bbox": [
+        121.7311,
+        24.72198,
+        121.78508,
+        24.77476
+      ],
+      "center": [
+        121.75809,
+        24.74837
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "hualien:Hualien_aerialphoto_1948",
+      "endpoint": "hualien",
+      "layerId": "Hualien_aerialphoto_1948",
+      "region": "花蓮縣",
+      "regionOrder": 12,
+      "title": "花蓮光復鄉舊航照影像(1948)",
+      "year": "1948",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/hualien/file-exists.php?img=Hualien_aerialphoto_1948-png-{z}-{x}-{y}",
+      "bbox": [
+        121.35484,
+        23.63204,
+        121.48665,
+        23.76314
+      ],
+      "center": [
+        121.42075,
+        23.69759
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "hualien:Hualien_aerialphoto_1948_AI",
+      "endpoint": "hualien",
+      "layerId": "Hualien_aerialphoto_1948_AI",
+      "region": "花蓮縣",
+      "regionOrder": 12,
+      "title": "花蓮光復鄉舊航照影像AI上色(1948)",
+      "year": "1948",
+      "isAiColor": true,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/hualien/file-exists.php?img=Hualien_aerialphoto_1948_AI-png-{z}-{x}-{y}",
+      "bbox": [
+        121.35484,
+        23.63204,
+        121.48665,
+        23.76314
+      ],
+      "center": [
+        121.42075,
+        23.69759
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "hualien:Hualien_aerialphoto_1980",
+      "endpoint": "hualien",
+      "layerId": "Hualien_aerialphoto_1980",
+      "region": "花蓮縣",
+      "regionOrder": 12,
+      "title": "花蓮光復鄉舊航照影像(1980)",
+      "year": "1980",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/hualien/file-exists.php?img=Hualien_aerialphoto_1980-png-{z}-{x}-{y}",
+      "bbox": [
+        121.25644,
+        23.64668,
+        121.50981,
+        23.74984
+      ],
+      "center": [
+        121.38313,
+        23.69826
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "hualien:Hualien_aerialphoto_1980_AI",
+      "endpoint": "hualien",
+      "layerId": "Hualien_aerialphoto_1980_AI",
+      "region": "花蓮縣",
+      "regionOrder": 12,
+      "title": "花蓮光復鄉舊航照影像AI上色(1980)",
+      "year": "1980",
+      "isAiColor": true,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/hualien/file-exists.php?img=Hualien_aerialphoto_1980_AI-png-{z}-{x}-{y}",
+      "bbox": [
+        121.25644,
+        23.64668,
+        121.50981,
+        23.74984
+      ],
+      "center": [
+        121.38313,
+        23.69826
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "penghu:Penghu_aerialphoto_1943",
+      "endpoint": "penghu",
+      "layerId": "Penghu_aerialphoto_1943",
+      "region": "澎湖縣",
+      "regionOrder": 13,
+      "title": "馬公港歷史航照(1943)",
+      "year": "1943",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/penghu/file-exists.php?img=Penghu_aerialphoto_1943-png-{z}-{x}-{y}",
+      "bbox": [
+        119.53038,
+        23.5143,
+        119.6091,
+        23.58381
+      ],
+      "center": [
+        119.56974,
+        23.54906
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "penghu:Penghu_aerialphoto_1948",
+      "endpoint": "penghu",
+      "layerId": "Penghu_aerialphoto_1948",
+      "region": "澎湖縣",
+      "regionOrder": 13,
+      "title": "澎湖縣湖西鄉歷史航照(1948)",
+      "year": "1948",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/penghu/file-exists.php?img=Penghu_aerialphoto_1948-png-{z}-{x}-{y}",
+      "bbox": [
+        119.54129,
+        23.49302,
+        119.71195,
+        23.63824
+      ],
+      "center": [
+        119.62662,
+        23.56563
+      ],
+      "defaultZoom": 13.8,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "penghu:Penghu_aerialphoto_1974",
+      "endpoint": "penghu",
+      "layerId": "Penghu_aerialphoto_1974",
+      "region": "澎湖縣",
+      "regionOrder": 13,
+      "title": "澎湖縣湖西鄉歷史航照(1974)",
+      "year": "1974",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/penghu/file-exists.php?img=Penghu_aerialphoto_1974-png-{z}-{x}-{y}",
+      "bbox": [
+        119.59989,
+        23.53776,
+        119.69538,
+        23.61288
+      ],
+      "center": [
+        119.64764,
+        23.57532
+      ],
+      "defaultZoom": 14.5,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    },
+    {
+      "id": "kinmen:Kinmen_aerialphoto_1958",
+      "endpoint": "kinmen",
+      "layerId": "Kinmen_aerialphoto_1958",
+      "region": "金門縣",
+      "regionOrder": 14,
+      "title": "金門舊航照圖(1958.09.10)",
+      "year": "1958",
+      "isAiColor": false,
+      "isWideCoverage": false,
+      "format": "png",
+      "tileUrl": "https://gis.sinica.edu.tw/kinmen/file-exists.php?img=Kinmen_aerialphoto_1958-png-{z}-{x}-{y}",
+      "bbox": [
+        118.19735,
+        24.37897,
+        118.4924,
+        24.55422
+      ],
+      "center": [
+        118.34488,
+        24.4666
+      ],
+      "defaultZoom": 13,
+      "maxzoom": 18,
+      "attribution": "© 中研院人社中心 GIS 專題中心"
+    }
+  ]
+}
