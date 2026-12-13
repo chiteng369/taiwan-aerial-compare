@@ -234,7 +234,7 @@ export function SearchSidebar({
   const shownPhotos = filteredPhotos.slice(0, visibleCount);
 
   return (
-    <aside className="flex h-full w-full sm:w-[376px] shrink-0 flex-col border-r border-slate-800/90 bg-slate-950/95 text-slate-100 backdrop-blur-xl z-20">
+    <aside className="fixed inset-0 z-40 flex h-[100dvh] w-full flex-col border-r border-slate-800/90 bg-slate-950/98 text-slate-100 backdrop-blur-xl md:static md:z-20 md:h-full md:w-[376px] md:shrink-0 md:bg-slate-950/95">
       {/* Header */}
       <div className="flex items-center justify-between border-b border-slate-800/90 px-4 py-3">
         <div className="min-w-0">

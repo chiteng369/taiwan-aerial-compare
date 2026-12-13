@@ -73,7 +73,9 @@ export function App() {
   const [mosaicCatalog, setMosaicCatalog] = useState<MosaicCatalog | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
 
-  const [sidebarOpen, setSidebarOpen] = useState(true);
+  const [sidebarOpen, setSidebarOpen] = useState(
+    () => typeof window === 'undefined' || window.innerWidth >= 768
+  );
   const [statsOpen, setStatsOpen] = useState(false);
 
   // Default to zero-offset Orthorectified Historical Aerial WMTS (99 layers across Taiwan)
@@ -316,6 +318,9 @@ export function App() {
       setAlignMode(false);
       setGcpState(INITIAL_GCP);
       setActiveMosaicId(mosaic.id);
+      if (typeof window !== 'undefined' && window.innerWidth < 768) {
+        setSidebarOpen(false);
+      }
 
       // Only fly if keepView is false AND current center is outside this mosaic's bbox
       const [lng, lat] = mapCenter;
@@ -336,6 +341,9 @@ export function App() {
       setMode('single');
       setGcpState(INITIAL_GCP);
       setActiveFid(photo.fid);
+      if (typeof window !== 'undefined' && window.innerWidth < 768) {
+        setSidebarOpen(false);
+      }
       handleFlyTo(photo.center, Math.max(mapZoom, 13.0));
     },
     [handleFlyTo, mapZoom]
@@ -740,7 +748,7 @@ export function App() {
   }
 
   return (
-    <div className="relative flex h-full w-full overflow-hidden bg-slate-950">
+    <div className="relative flex h-[100dvh] w-full overflow-hidden bg-slate-950">
       {/* Left Fast Lookup Sidebar */}
       {sidebarOpen && (
         <SearchSidebar
@@ -812,15 +820,16 @@ export function App() {
         )}
 
         {/* Top-left floating bar */}
-        <div className="pointer-events-none absolute left-3 top-3 right-3 z-30 flex flex-wrap items-start justify-between gap-2">
-          <div className="pointer-events-auto flex flex-wrap items-center gap-1.5">
+        <div className="pointer-events-none absolute left-2 top-2 right-2 sm:left-3 sm:top-3 sm:right-3 z-30 flex flex-wrap items-start justify-between gap-1.5 sm:gap-2">
+          <div className="pointer-events-auto flex flex-wrap items-center gap-1 sm:gap-1.5">
             {!sidebarOpen && (
               <button
                 onClick={() => setSidebarOpen(true)}
-                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700/80 bg-slate-900/92 hover:bg-slate-800 px-3 py-1.5 text-xs font-semibold text-sky-300 shadow-xl backdrop-blur cursor-pointer"
+                className="inline-flex items-center gap-1 rounded-xl border border-slate-700/80 bg-slate-900/92 hover:bg-slate-800 px-2.5 sm:px-3 py-1.5 text-xs font-semibold text-sky-300 shadow-xl backdrop-blur cursor-pointer"
               >
-                <PanelLeftOpen className="h-4 w-4" />
-                <span>
+                <PanelLeftOpen className="h-4 w-4 shrink-0" />
+                <span className="sm:hidden">選單</span>
+                <span className="hidden sm:inline">
                   {mode === 'mosaic'
                     ? `正射航照 (${viewportMosaics.length} 組可用)`
                     : `原始單張 (${filteredPhotos.length.toLocaleString()})`}
@@ -829,7 +838,7 @@ export function App() {
             )}
 
             {/* Swipe Mode Selector */}
-            <div className="flex items-center rounded-xl border border-slate-700/80 bg-slate-900/90 p-1 shadow-xl backdrop-blur">
+            <div className="flex items-center rounded-xl border border-slate-700/80 bg-slate-900/90 p-0.5 sm:p-1 shadow-xl backdrop-blur">
               <button
                 onClick={() => {
                   setOrientation('horizontal');
@@ -878,24 +887,38 @@ export function App() {
             </div>
 
             {orientation === 'opacity' && !alignMode && (
-              <div className="flex items-center gap-2 rounded-xl border border-slate-700/80 bg-slate-900/90 px-3 py-1.5 text-xs shadow-xl backdrop-blur">
-                <span className="text-slate-400">舊圖濃度</span>
+              <div className="flex items-center gap-2 rounded-xl border border-slate-700/80 bg-slate-900/90 px-2.5 py-1 text-xs shadow-xl backdrop-blur">
+                <span className="text-slate-400 text-[11px]">濃度</span>
                 <input
                   type="range"
                   min={0}
                   max={100}
                   value={Math.round(swipePercent)}
                   onChange={(e) => setSwipePercent(Number(e.target.value))}
-                  className="w-24 accent-amber-400 cursor-pointer"
+                  className="w-20 sm:w-24 accent-amber-400 cursor-pointer"
                 />
-                <span className="w-8 font-mono-code text-[11px] text-amber-300">
+                <span className="w-7 font-mono-code text-[11px] text-amber-300">
                   {Math.round(swipePercent)}%
                 </span>
               </div>
             )}
 
-            {/* Modern Basemap Switcher */}
-            <div className="flex items-center gap-1 rounded-xl border border-slate-700/80 bg-slate-900/90 p-1 shadow-xl backdrop-blur">
+            {/* Mobile Modern Basemap compact dropdown (< sm) */}
+            <select
+              aria-label="切換現代衛星空拍底圖"
+              value={modernBasemap}
+              onChange={(e) => setModernBasemap(e.target.value as ModernBasemapId)}
+              className="sm:hidden rounded-xl border border-slate-700/80 bg-slate-900/92 px-2 py-1.5 text-[11px] font-semibold text-sky-300 shadow-xl backdrop-blur focus:border-sky-400 focus:outline-none"
+            >
+              {MODERN_BASEMAPS.map((b) => (
+                <option key={b.id} value={b.id} className="bg-slate-900 text-slate-100">
+                  {b.shortName}
+                </option>
+              ))}
+            </select>
+
+            {/* Desktop Modern Basemap Switcher (>= sm) */}
+            <div className="hidden sm:flex items-center gap-1 rounded-xl border border-slate-700/80 bg-slate-900/90 p-1 shadow-xl backdrop-blur">
               <MapIcon className="ml-1.5 h-3.5 w-3.5 text-sky-400 hidden md:block" />
               {MODERN_BASEMAPS.map((b) => (
                 <button
@@ -917,12 +940,12 @@ export function App() {
             <button
               onClick={handleShareLink}
               title="複製目前古今比對視角分享連結"
-              className="inline-flex items-center gap-1 rounded-xl border border-slate-700/80 bg-slate-900/90 hover:bg-slate-800 px-2.5 py-1.5 text-[11px] font-medium text-slate-200 shadow-xl backdrop-blur transition cursor-pointer"
+              className="inline-flex items-center gap-1 rounded-xl border border-slate-700/80 bg-slate-900/90 hover:bg-slate-800 px-2 sm:px-2.5 py-1.5 text-[11px] font-medium text-slate-200 shadow-xl backdrop-blur transition cursor-pointer"
             >
               {copiedToast ? (
                 <>
                   <Check className="h-3.5 w-3.5 text-emerald-400" />
-                  <span className="text-emerald-300">已複製</span>
+                  <span className="text-emerald-300 hidden sm:inline">已複製</span>
                 </>
               ) : (
                 <>
@@ -992,7 +1015,7 @@ export function App() {
 
         {/* Bottom-center Smart Historic Year Timeline (in Mosaic mode) */}
         {mode === 'mosaic' && viewportMosaics.length > 0 && (
-          <div className="pointer-events-none absolute inset-x-3 bottom-3 z-20">
+          <div className="pointer-events-none absolute inset-x-2 sm:inset-x-3 bottom-2 sm:bottom-3 pb-[env(safe-area-inset-bottom)] z-20">
             <MosaicTimelineBar
               availableMosaics={viewportMosaics}
               activeMosaicId={activeMosaicId}
@@ -1006,7 +1029,7 @@ export function App() {
           activePhoto &&
           missionPhotos.length > 1 &&
           !alignMode && (
-            <div className="pointer-events-none absolute inset-x-3 bottom-3 z-20">
+            <div className="pointer-events-none absolute inset-x-2 sm:inset-x-3 bottom-2 sm:bottom-3 pb-[env(safe-area-inset-bottom)] z-20">
               <FlightFilmstrip
                 missionPhotos={missionPhotos}
                 activeFid={activePhoto.fid}

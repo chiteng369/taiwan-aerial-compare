@@ -144,25 +144,25 @@ export function AlignmentToolbar({
     autoAlignResult?.candidates.find((c) => c.rotateQuarter === q);
 
   return (
-    <div className="pointer-events-auto relative z-40 flex flex-col items-end">
+    <div className="pointer-events-auto relative z-40 flex flex-col items-end max-w-full">
       {/* Compact floating pill */}
-      <div className="flex flex-wrap items-center gap-1.5 rounded-xl border border-slate-700/80 bg-slate-900/92 px-2.5 py-1.5 shadow-xl backdrop-blur-md">
-        <div className="flex items-center gap-2 pr-1.5 border-r border-slate-700/80">
-          <span className="inline-flex items-center rounded-md bg-amber-500/20 px-1.5 py-0.5 text-[11px] font-bold font-mono-code text-amber-300">
+      <div className="flex flex-wrap items-center gap-1 sm:gap-1.5 rounded-xl border border-slate-700/80 bg-slate-900/92 px-2 sm:px-2.5 py-1 sm:py-1.5 shadow-xl backdrop-blur-md max-w-full">
+        <div className="flex items-center gap-1.5 sm:gap-2 pr-1.5 border-r border-slate-700/80 min-w-0">
+          <span className="inline-flex items-center rounded-md bg-amber-500/20 px-1.5 py-0.5 text-[10px] sm:text-[11px] font-bold font-mono-code text-amber-300 shrink-0">
             {photo.year}
           </span>
-          <div className="text-xs leading-tight">
-            <div className="font-semibold text-slate-100 flex items-center gap-1.5">
-              <span>
+          <div className="text-[11px] sm:text-xs leading-tight min-w-0">
+            <div className="font-semibold text-slate-100 flex items-center gap-1 truncate">
+              <span className="truncate">
                 {photo.county} {photo.town}
               </span>
               {isModified && (
-                <span className="rounded bg-emerald-500/20 px-1 py-0.2 text-[9px] font-medium text-emerald-300">
+                <span className="shrink-0 rounded bg-emerald-500/20 px-1 py-0.2 text-[9px] font-medium text-emerald-300">
                   已校正
                 </span>
               )}
             </div>
-            <div className="text-[10px] font-mono-code text-slate-400">
+            <div className="text-[10px] font-mono-code text-slate-400 hidden sm:block">
               {photo.misNo} #{photo.photoNo}
               {photo.date ? ` · ${photo.date}` : ''}
             </div>
@@ -258,9 +258,9 @@ export function AlignmentToolbar({
         </a>
       </div>
 
-      {/* Interactive Alignment Studio Drawer */}
+      {/* Interactive Alignment Studio Drawer: bottom-sheet on mobile, floating panel on desktop */}
       {alignMode && !panelHidden && (
-        <div className="absolute right-0 top-full mt-2 z-50 w-[352px] max-h-[calc(100vh-140px)] overflow-y-auto rounded-2xl border border-emerald-500/45 bg-slate-900/97 p-3.5 shadow-2xl backdrop-blur-md space-y-3 text-xs">
+        <div className="fixed inset-x-2 bottom-2 z-50 max-h-[52dvh] overflow-y-auto rounded-2xl border border-emerald-500/45 bg-slate-900/97 p-3.5 shadow-2xl backdrop-blur-md space-y-3 text-xs sm:absolute sm:inset-x-auto sm:bottom-auto sm:right-0 sm:top-full sm:mt-2 sm:w-[352px] sm:max-h-[calc(100vh-140px)]">
           {/* Header & Undo/Reset */}
           <div className="flex items-center justify-between border-b border-slate-800 pb-2">
             <div>

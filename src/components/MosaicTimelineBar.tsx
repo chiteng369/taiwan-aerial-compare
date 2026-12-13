@@ -36,7 +36,7 @@ export function MosaicTimelineBar({
       : null;
 
   return (
-    <div className="pointer-events-auto mx-auto max-w-[min(92vw,880px)] rounded-2xl border border-sky-500/35 bg-slate-900/93 shadow-2xl backdrop-blur-md overflow-hidden">
+    <div className="pointer-events-auto mx-auto w-full sm:max-w-[min(92vw,880px)] rounded-2xl border border-sky-500/35 bg-slate-900/93 shadow-2xl backdrop-blur-md overflow-hidden">
       <div className="flex items-center justify-between gap-2 px-3 py-1.5 border-b border-slate-800/80">
         <div className="flex items-center gap-2 text-xs min-w-0">
           <Clock className="h-3.5 w-3.5 shrink-0 text-sky-400" />

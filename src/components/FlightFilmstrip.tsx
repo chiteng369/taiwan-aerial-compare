@@ -16,7 +16,9 @@ export function FlightFilmstrip({
   onSelectPhoto,
   onHoverPhoto,
 }: FlightFilmstripProps) {
-  const [collapsed, setCollapsed] = useState(false);
+  const [collapsed, setCollapsed] = useState(
+    () => typeof window !== 'undefined' && window.innerWidth < 640
+  );
   const activeRef = useRef<HTMLButtonElement | null>(null);
 
   const activeIdx = missionPhotos.findIndex((p) => p.fid === activeFid);
@@ -39,7 +41,7 @@ export function FlightFilmstrip({
     activeIdx < missionPhotos.length - 1 ? missionPhotos[activeIdx + 1] : null;
 
   return (
-    <div className="pointer-events-auto mx-auto max-w-[min(92vw,860px)] rounded-2xl border border-slate-700/80 bg-slate-900/92 shadow-2xl backdrop-blur-md overflow-hidden">
+    <div className="pointer-events-auto mx-auto w-full sm:max-w-[min(92vw,860px)] rounded-2xl border border-slate-700/80 bg-slate-900/92 shadow-2xl backdrop-blur-md overflow-hidden">
       <div className="flex items-center justify-between gap-2 px-3 py-1.5 border-b border-slate-800/80">
         <div className="flex items-center gap-2 text-xs">
           <Film className="h-3.5 w-3.5 text-amber-400" />
@@ -50,7 +52,8 @@ export function FlightFilmstrip({
             {activePhoto.misNo}
           </span>
           <span className="text-[11px] text-slate-400">
-            第 {activeIdx + 1} / {missionPhotos.length} 張（快捷鍵 [ / ] 切換）
+            第 {activeIdx + 1} / {missionPhotos.length} 張
+            <span className="hidden sm:inline">（快捷鍵 [ / ] 切換）</span>
           </span>
         </div>
         <div className="flex items-center gap-1">

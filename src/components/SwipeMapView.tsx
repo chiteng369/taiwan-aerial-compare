@@ -1171,16 +1171,16 @@ export function SwipeMapView({
       )}
 
       {/* Side comparison floating badges (lifted cleanly above bottom timeline/filmstrip) */}
-      <div className="pointer-events-none absolute left-3 bottom-32 z-20 flex items-center gap-2">
-        <div className="rounded-lg border border-amber-400/40 bg-slate-950/85 px-2.5 py-1 text-[11px] font-medium text-amber-200 shadow-lg backdrop-blur">
+      <div className="pointer-events-none absolute left-2.5 sm:left-3 bottom-[118px] md:bottom-32 z-20 flex items-center gap-2 max-w-[calc(100vw-68px)] sm:max-w-[65%]">
+        <div className="truncate rounded-lg border border-amber-400/40 bg-slate-950/85 px-2 sm:px-2.5 py-1 text-[10px] sm:text-[11px] font-medium text-amber-200 shadow-lg backdrop-blur">
           <span className="mr-1.5 inline-block h-2 w-2 rounded-full bg-amber-400" />
           {isTransparentAlignView
-            ? `精細對位模式（舊圖 ${alignOpacity}%）：`
+            ? `對位 (${alignOpacity}%)：`
             : orientation === 'vertical'
-              ? '上方：'
+              ? '上：'
               : orientation === 'opacity'
-                ? '疊圖：'
-                : '左側：'}
+                ? '疊：'
+                : '左：'}
           {historicLabel}
         </div>
       </div>
@@ -1240,6 +1240,12 @@ export function SwipeMapView({
             type="button"
             onPointerDown={(e) => {
               e.stopPropagation();
+              e.preventDefault();
+              try {
+                e.currentTarget.setPointerCapture(e.pointerId);
+              } catch {
+                // ignore
+              }
               setDragging(true);
             }}
             onDoubleClick={() => onSwipeChange(50)}
@@ -1249,7 +1255,7 @@ export function SwipeMapView({
             }}
             aria-label="左右拖曳捲簾分隔線（雙擊重設為 50%）"
             title="左右拖曳改變古今對比畫面（雙擊回 50%）"
-            className={`pointer-events-auto absolute top-1/2 -translate-y-1/2 flex h-12 w-12 items-center justify-center rounded-full border-2 border-amber-300 bg-slate-950/90 text-amber-300 shadow-[0_0_24px_rgba(0,0,0,0.65)] backdrop-blur transition-transform cursor-ew-resize ${
+            className={`pointer-events-auto touch-none absolute top-1/2 -translate-y-1/2 flex h-12 w-12 items-center justify-center rounded-full border-2 border-amber-300 bg-slate-950/90 text-amber-300 shadow-[0_0_24px_rgba(0,0,0,0.65)] backdrop-blur transition-transform cursor-ew-resize ${
               dragging ? 'scale-110 bg-amber-400 text-slate-950' : 'hover:scale-105'
             }`}
           >
@@ -1268,12 +1274,18 @@ export function SwipeMapView({
             type="button"
             onPointerDown={(e) => {
               e.stopPropagation();
+              e.preventDefault();
+              try {
+                e.currentTarget.setPointerCapture(e.pointerId);
+              } catch {
+                // ignore
+              }
               setDragging(true);
             }}
             onDoubleClick={() => onSwipeChange(50)}
             aria-label="上下拖曳捲簾分隔線（雙擊重設為 50%）"
             title="上下拖曳改變古今對比畫面（雙擊回 50%）"
-            className={`pointer-events-auto absolute left-1/2 -translate-x-1/2 flex h-12 w-12 items-center justify-center rounded-full border-2 border-amber-300 bg-slate-950/90 text-amber-300 shadow-[0_0_24px_rgba(0,0,0,0.65)] backdrop-blur transition-transform cursor-ns-resize ${
+            className={`pointer-events-auto touch-none absolute left-1/2 -translate-x-1/2 flex h-12 w-12 items-center justify-center rounded-full border-2 border-amber-300 bg-slate-950/90 text-amber-300 shadow-[0_0_24px_rgba(0,0,0,0.65)] backdrop-blur transition-transform cursor-ns-resize ${
               dragging ? 'scale-110 bg-amber-400 text-slate-950' : 'hover:scale-105'
             }`}
           >
