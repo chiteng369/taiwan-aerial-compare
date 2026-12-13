@@ -111,7 +111,7 @@ export function App() {
     initialUrl.fid || DEFAULT_PHOTO_FID
   );
   const [hoveredFid, setHoveredFid] = useState<number | null>(null);
-  const [quality, setQuality] = useState<ImageQualityTier>(1037);
+  const [quality, setQuality] = useState<ImageQualityTier>(4148);
   const [imageStatus, setImageStatus] = useState<
     'idle' | 'loading' | 'loaded' | 'error'
   >('idle');
